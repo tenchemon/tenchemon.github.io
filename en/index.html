@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App Collection</title>
+<meta name="description" content="A list of the 14 iPhone / iPad apps I develop on my own, with app development requests and contact.">
+<link rel="alternate" hreflang="ja" href="https://tenchemon.github.io/">
+<link rel="alternate" hreflang="en" href="https://tenchemon.github.io/en/">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #16202e;
+    --muted: #5d6b7d;
+    --line: #e3e8ee;
+    --card: #f7f9fb;
+    --accent: #1b4f9c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1729;
+      --fg: #e8edf4;
+      --muted: #9aa8ba;
+      --line: #24334c;
+      --card: #16223a;
+      --accent: #7db1ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 2rem; margin-bottom: 2.5rem; }
+  h1 { font-size: 1.5rem; margin: 0 0 .5rem; letter-spacing: .01em; }
+  .lead { color: var(--muted); margin: 0; }
+  h2 {
+    font-size: .95rem; letter-spacing: .08em; color: var(--muted);
+    margin: 2.75rem 0 1rem; font-weight: 600;
+  }
+  ul.apps { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+  ul.apps a, ul.apps .soon {
+    display: block; padding: .95rem 1.1rem;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    text-decoration: none; color: inherit;
+  }
+  ul.apps a:hover, ul.apps a:focus { border-color: var(--accent); }
+  .name { font-weight: 600; }
+  .badge {
+    display: inline-block; margin-left: .5rem; padding: 0 .55rem;
+    border: 1px solid var(--line); border-radius: 999px;
+    font-size: .75rem; font-weight: 400; color: var(--muted); vertical-align: .1em;
+  }
+  .guide { margin: .35rem 0 0 1.1rem; font-size: .85rem; }
+  .guide a { color: var(--muted); }
+  .guide a:hover, .guide a:focus { color: var(--accent); }
+  .desc { color: var(--muted); font-size: .9rem; display: block; margin-top: .1rem; }
+  section.note {
+    margin-top: 3rem; padding: 1.25rem 1.35rem;
+    border: 1px solid var(--line); border-radius: 12px; background: var(--card);
+  }
+  section.note h2 { margin-top: 0; }
+  section.note p { margin: .6rem 0; font-size: .95rem; }
+  a { color: var(--accent); }
+  .lang { margin: 0 0 1rem; font-size: .85rem; }
+  .lang a { color: var(--muted); }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .85rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="lang"><a href="/" lang="ja">日本語</a> | English</p>
+    <h1>App Collection</h1>
+    <p class="lead">I started building apps with just an iPad, and now I use a Mac as well.<br>
+    Here are the 14 apps I've released so far.</p>
+  </header>
+
+  <h2>KEEP TRACK</h2>
+  <ul class="apps">
+    <li><a href="https://apps.apple.com/app/id6757196769">
+      <span class="name">MyNikki (MyDiary)</span>
+      <span class="desc">A simple daily journal</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6757731650">
+      <span class="name">Gift &amp; Celebration Tracker（お祝い帳）<span class="badge">Japanese only</span></span>
+      <span class="desc">Record who you gave gifts and cash gifts to, and how much</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6758040665">
+      <span class="name">Household Finance（家計と個人の財務管理）<span class="badge">Japanese only</span></span>
+      <span class="desc">Manage your household budget and assets in one place</span></a></li>
+    <li><a href="https://apps.apple.com/jp/app/id6819746510">
+      <span class="name">Stock &amp; Dividend Ledger（かぶ台帳）<span class="badge">Japan App Store only</span></span>
+      <span class="desc">Track dividends and after-tax gains on stocks for investors in Japan</span></a></li>
+    <li><a href="https://apps.apple.com/jp/app/id6830678236">
+      <span class="name">NasVault<span class="badge">Japan App Store only</span></span>
+      <span class="desc">Encrypt photos, videos and documents and keep them on your home NAS</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6758855497">
+      <span class="name">PassKura（パス蔵）</span>
+      <span class="desc">Keep passwords, cards and account details encrypted on your device only</span></a></li>
+  </ul>
+
+  <h2>PLAN YOUR DAY</h2>
+  <ul class="apps">
+    <li><a href="https://apps.apple.com/app/id6757105415">
+      <span class="name">Kondate Planner</span>
+      <span class="desc">Save your recipes and plan everyday meals</span></a>
+      <p class="guide"><a href="https://brainy-broker-861.notion.site/304ee1fde07f805eba3ee05b42e45a29">User guide (CSV import, AI prompts, FAQ)</a></p></li>
+    <li><a href="https://apps.apple.com/app/id6762625500">
+      <span class="name">TaskFlow<span class="badge">Japanese only</span></span>
+      <span class="desc">Manage your tasks and timeline together</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6771660347">
+      <span class="name">Prompt Planter</span>
+      <span class="desc">Save and organize your AI prompts</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6795068850">
+      <span class="name">Life Plan Blueprint（ライフプラン設計図）<span class="badge">Japanese only</span></span>
+      <span class="desc">Project your assets up to age 100</span></a></li>
+  </ul>
+
+  <h2>ENJOY YOUR HOBBIES &amp; GET OUT</h2>
+  <ul class="apps">
+    <li><a href="https://apps.apple.com/app/id6759249812">
+      <span class="name">TennisGear</span>
+      <span class="desc">Keep your tennis equipment organized</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6760320706">
+      <span class="name">Japan Rest Stop Finder（どのSA通る？）</span>
+      <span class="desc">See the expressway rest stops and facilities along your route in Japan</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6809176034">
+      <span class="name">Oshaberi Nui</span>
+      <span class="desc">Make a plush toy talk through a Bluetooth speaker</span></a></li>
+    <li><a href="https://apps.apple.com/app/id6812399007">
+      <span class="name">Yorozu Planner</span>
+      <span class="desc">Put events, date ranges, deadlines and anniversaries on one calendar</span></a></li>
+  </ul>
+
+  <p class="guide" style="margin-left:0">Apps marked “Japanese only” have screens in Japanese only. Apps marked “Japan App Store only” are available only on the Japanese App Store.</p>
+
+  <section class="note">
+    <h2>About your data</h2>
+    <p>The data you enter in these apps (budgets, assets, journal entries, tasks and so on)
+    <strong>is stored on your device.</strong>
+    It is never sent to my servers, and no account is required.</p>
+    <p>Some apps show ads, and Google AdMob collects data to deliver them.
+    What is collected differs from app to app, so
+    <strong>please see the privacy policy on each app's App Store page for details.</strong></p>
+  </section>
+
+  <section class="note">
+    <h2>App development requests</h2>
+    <p>I build iPhone apps on request for individuals. If you have an idea for an app you wish existed, I can turn it into a simple, practical app like the ones above.</p>
+    <p>Consultation, a prototype and a trial on TestFlight are free. For pricing, timelines and what I can take on, see the <a href="https://techemo.base.shop/items/145593341">development request page (BASE)</a>. The request page and consultations are in Japanese.</p>
+  </section>
+
+  <section class="note">
+    <h2>Contact</h2>
+    <p>For bug reports, feature requests or any other questions, please use the
+    <a href="https://forms.gle/oqE4H5FuagMCJnbp8">contact form</a>.
+    It is shared by all of my apps.</p>
+    <p>Mentioning which app you are writing about helps me reply sooner.</p>
+  </section>
+
+  <footer>
+    &copy; 2026 Yusuke Nakashima
+  </footer>
+
+</div>
+</body>
+</html>
